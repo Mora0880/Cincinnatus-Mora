@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Mejorada con Node</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <div class="background-orb orb-left"></div>
+        <div class="background-orb orb-right"></div>
+
+        <main class="hero-layout">
+            <section class="hero-card">
+                <p class="eyebrow">Proyecto en Node</p>
+                <h1>Pagina web mejorada</h1>
+                <p class="hero-text">
+                    Esta version usa Node y Express para servir una pagina moderna, clara y agradable
+                    visualmente sin depender de React.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="primary-button" href="#contenido">Ver contenido</a>
+                    <a class="secondary-button" href="#detalles">Mas detalles</a>
+                </div>
+            </section>
+
+            <section class="info-panel" id="contenido">
+                <div class="panel-badge">HTML + CSS + Node</div>
+                <h2>Una base sencilla pero con mejor presencia</h2>
+                <p>
+                    La pagina mantiene una estructura simple, pero ahora corre desde un servidor Node
+                    con una composicion visual limpia y lista para presentar.
+                </p>
+
+                <div class="feature-grid">
+                    <article class="feature-card">
+                        <h3>Servidor Express</h3>
+                        <p>La pagina se sirve con Node de forma directa y facil de ejecutar.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Responsive</h3>
+                        <p>Se adapta bien a pantallas pequenas y grandes para una captura mas profesional.</p>
+                    </article>
+
+                    <article class="feature-card">
+                        <h3>Facil de editar</h3>
+                        <p>Puedes cambiar textos, estilos y secciones sin depender de componentes React.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="details-card" id="detalles">
+                <h2>Sobre esta entrega</h2>
+                <p>
+                    Esta pagina fue convertida desde React/Vite a una app Node sencilla con Express,
+                    ideal para ejecutarla localmente con <code>npm start</code>.
+                </p>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
